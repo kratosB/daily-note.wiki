@@ -1,1 +1,0 @@
-https://github.com/kratosB/daily-note/wiki/Mysql%E7%B4%A2%E5%BC%95%E6%80%BB%E7%BB%93#3-%E7%B4%A2%E5%BC%95%E5%8C%BA%E5%88%86%E5%BA%A6
